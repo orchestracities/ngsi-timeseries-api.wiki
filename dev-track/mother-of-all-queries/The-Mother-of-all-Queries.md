@@ -41,6 +41,6 @@ In the upcoming sections we will
 
 
 
-[model]: ./Conceptual-Model.md
-[scenarios]: ./Success-and-Failure-Scenarios.md
-[issues]: ./Issues.md
+[model]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Conceptual-Model
+[scenarios]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Success-and-Failure-Scenarios
+[issues]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Issues

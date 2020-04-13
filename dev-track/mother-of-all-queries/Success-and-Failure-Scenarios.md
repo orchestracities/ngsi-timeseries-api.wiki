@@ -132,6 +132,7 @@ For the sake of completeness, here's an example of success scenario:
 [Prev][prev] | [Next][next]
 
 
-[up]: ./The-Mother-of-all-Queries.md
-[prev]: ./Conceptual-Model.md
-[next]: ./Issues.md
+[up]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
+[prev]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Conceptual-Model
+[next]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Issues
+

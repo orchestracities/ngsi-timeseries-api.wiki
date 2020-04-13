@@ -155,5 +155,5 @@ Explicitly: you're looking at guesstimates.
 [Prev][prev]
 
 
-[up]: ./The-Mother-of-all-Queries.md
-[prev]: ./Success-and-Failure-Scenarios.md
+[up]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
+[prev]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Success-and-Failure-Scenarios

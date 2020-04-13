@@ -20,6 +20,6 @@
 
 
 
-[enty]: ./dev-track/enteater/Enteater.md
-[moaq]: ./dev-track/mother-of-all-queries/The-Mother-of-all-Queries.md
-[pres]: ./user-track/presentations/Presentations.md
+[enty]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Enteater
+[moaq]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
+[pres]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Presentations

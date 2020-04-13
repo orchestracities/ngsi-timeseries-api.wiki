@@ -6,5 +6,5 @@
 
 
 
-[berlin-2019]: ./fiware-summit.berlin.oct-2019.pdf
-[malaga-2018]: ./fiware-summit.malaga.nov-2018 .pdf
+[berlin-2019]: files/presentations/fiware-summit.berlin.oct-2019.pdf
+[malaga-2018]: files/presentations/fiware-summit.malaga.nov-2018.pdf

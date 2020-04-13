@@ -296,6 +296,6 @@ be `[] ++ collect(T2) ++ [] ++ collect(T4) ++ ... = [ d2, d4, ...]`.
 [Next][next]
 
 
-[up]: ./The-Mother-of-all-Queries.md
-[next]: ./Success-and-Failure-Scenarios.md
+[up]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
+[next]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Success-and-Failure-Scenarios
 
