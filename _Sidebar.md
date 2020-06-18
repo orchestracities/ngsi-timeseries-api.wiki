@@ -6,6 +6,7 @@ Developer Track
 * [Enteater][enty]
 
 User Track
+* [QL in pictures][ql-in-pics]
 * [Presentations][pres]
 
 
@@ -16,3 +17,4 @@ User Track
 [enty]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Enteater
 [moaq]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
 [pres]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Presentations
+[ql-in-pics]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/QuantumLeap-in-Pictures
