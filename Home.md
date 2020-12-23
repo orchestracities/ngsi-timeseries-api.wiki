@@ -6,6 +6,8 @@
 ### Developer track
 
 * [Cookbook][cookbook]. Tips & tricks for working on Quantum Leap.
+* [Gauging performance][perf]. Examples of collecting and analysing
+  performance metrics to tune QuantumLeap's performance.
 * [The mother of all queries][moaq]. If you're on a quest to know
   what sits beneath the API query endpoints, this is your starting
   point.
@@ -26,5 +28,6 @@
 [cookbook]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Dev-Cookbook
 [enty]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Enteater
 [moaq]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
+[perf]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Gauging-Performance
 [pres]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Presentations
 [ql-in-pics]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/QuantumLeap-in-Pictures
