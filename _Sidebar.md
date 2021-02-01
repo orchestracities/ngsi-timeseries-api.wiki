@@ -5,6 +5,7 @@ Developer Track
 * [Gauging performance][perf]
 * [Mother of all queries][moaq]
 * [Enteater][enty]
+* [Release procedure][release]
 
 User Track
 * [QL in pictures][ql-in-pics]
@@ -20,3 +21,4 @@ User Track
 [perf]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Gauging-Performance
 [pres]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Presentations
 [ql-in-pics]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/QuantumLeap-in-Pictures
+[release]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Release-Procedure
