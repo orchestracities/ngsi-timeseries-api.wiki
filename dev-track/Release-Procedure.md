@@ -38,9 +38,24 @@ version.
 Yep, we could streamline and automate some of the steps, but I'll leave
 that discussion for another day :-)
 
+Now the master branch is ready for the next dev cycle, e.g. `0.8.1`.
+To kick-off the next cycle:
+
+* Branch off from master.
+* In the new branch update the `reporter.version` module with the
+  new version number plus a `-dev` suffix, e.g. `0.8.1-dev`.
+* Ditto for the version test and for the API spec, `quantumleap.yml`.
+* Slap placeholders on `RELEASE_NOTES.md` to remind us we're in a
+  new release cycle. Just add a new section with a title reflecting
+  the dev cycle, e.g. `0.8.1-dev` and subsection headers: "New features",
+  "Bug fixes", "Documentation", "Technical debt".
+* Open a PR, merge your changes into master and delete the PR branch.
+
+Have a look at the changes in [PR 465][post-rel-pr-ex] for an example.
 
 
 
+[post-rel-pr-ex]: https://github.com/smartsdk/ngsi-timeseries-api/pull/465
 [rel-ex]: https://github.com/smartsdk/ngsi-timeseries-api/releases/tag/0.8.0
 [rel-pr-ex]: https://github.com/smartsdk/ngsi-timeseries-api/pull/434
 [semver]: https://semver.org/
