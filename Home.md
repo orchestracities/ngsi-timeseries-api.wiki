@@ -13,6 +13,7 @@
   point.
 * [The enteater][enty], eats entities with his long snout. Or what
   the notify endpoint actually does under the bonnet.
+* [Work a Q][wq]...work in progress!
 * [Cutting a release][release]. Quick-quick chop-chop recipe for
   releasing a new QuantumLeap version.
 
@@ -33,3 +34,4 @@
 [pres]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Presentations
 [ql-in-pics]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/QuantumLeap-in-Pictures
 [release]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Release-Procedure
+[wq]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Work-a-Q
