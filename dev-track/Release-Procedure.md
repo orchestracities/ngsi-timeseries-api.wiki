@@ -34,6 +34,7 @@ version.
   to the PR so peeps can click through to see the full release notes.
   Have a look at [Release 0.8.0][rel-ex] for an example.
 * Double check the new Docker image got uploaded to DockerHub.
+* Update new spec to swaggerhub, and tag it correctly.
 
 Yep, we could streamline and automate some of the steps, but I'll leave
 that discussion for another day :-)
