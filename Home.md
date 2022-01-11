@@ -14,6 +14,8 @@
 * [The enteater][enty], eats entities with his long snout. Or what
   the notify endpoint actually does under the bonnet.
 * [Work a Q][wq]...work in progress!
+* [No async free Lunch][async]. Is there any async IO low-hanging
+  fruit we can pick?
 * [Cutting a release][release]. Quick-quick chop-chop recipe for
   releasing a new QuantumLeap version.
 
@@ -27,6 +29,7 @@
 
 
 
+[async]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/No-async-free-Lunch
 [cookbook]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Dev-Cookbook
 [enty]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/Enteater
 [moaq]: https://github.com/smartsdk/ngsi-timeseries-api/wiki/The-Mother-of-all-Queries
