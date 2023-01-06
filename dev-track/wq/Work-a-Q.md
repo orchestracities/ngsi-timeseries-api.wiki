@@ -169,7 +169,7 @@ what RQ would do if *x > c*—think long-running task that fails.
 **TODO:**
 * Mapping functional & process view to code
 * Packages, modules and dependencies
-* Stream processing techniques
+* Stream processing techniques---[this comment](https://github.com/orchestracities/ngsi-timeseries-api/issues/707#issuecomment-1373734546) to #707 explains most of what you need to know
 
 #### Testing
 **TODO:**
